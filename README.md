@@ -1,0 +1,2 @@
+# mlops-zoomcamp
+practicing mlops
